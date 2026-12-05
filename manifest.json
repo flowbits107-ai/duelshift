@@ -1,0 +1,16 @@
+{
+  "name": "DuelShift",
+  "short_name": "DS",
+  "description": "a First-Person-Shooter game with a 1v1 mode",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#242424",
+  "theme_color": "#242424",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
